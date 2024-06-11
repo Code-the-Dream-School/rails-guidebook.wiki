@@ -2,7 +2,7 @@ _This page reflects Code the Dream's Ruby on Rails curriculum v.2, which was int
 
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
 
-The lessons and assignments are spread out across several repositories that include starter code as well as lesson/assignment instructions documents.  Here's a brief guide to help you know what repos are used for what lessons.  The individual lesson links for teaching guides and more on the specific weekly lessons are below the table.
+The lessons and assignments are spread out across several repositories that include starter code as well as lesson/assignment instruction documents.  Here's a brief guide to help you know what repos are used for what lessons.  The individual lesson links for teaching guides and more on the specific weekly lessons are below the table.
 
 | Week | Section | Lesson | Repository |
 | ------------- | ------------- | ------------- | ------------- |
