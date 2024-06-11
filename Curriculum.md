@@ -2,6 +2,16 @@ _This page reflects Code the Dream's Ruby on Rails curriculum v.2, which was int
 
 Below are links to learning objectives, curriculum resources, and rubrics for each lesson. Feel free to suggest contributions based on FAQs from students or resources you have found helpful!
 
+The lessons and assignments are spread out across several repositories that include starter code as well as lesson/assignment instructions documents.  Here's a brief guide to help you know what repos are used for what lessons.  The individual lesson links for teaching guides and more on the specific weekly lessons are below the table.
+
+| Week | Section | Lesson | Repository |
+| ------------- | ------------- | ------------- | ------------- |
+| 1<br/>2 | SQL | SQL Part 1<br/>SQL Part 2 | [sqlintro](https://github.com/Code-the-Dream-School/sqlintro) |
+| 3<br/>4<br/>5 | Ruby | Ruby Part 1<br/>Ruby Part 2<br/>Test First Development | [ROR-lesson-3-and-4](https://github.com/Code-the-Dream-School/ROR-lesson-3-and-4)<br/><br/>[Backend-ruby-testfirst](https://github.com/Code-the-Dream-School/Backend-ruby-testfirst) |
+| 6<br/>7<br/>8 | Rails | Rails Introduction<br/>Active Record Associations<br/>Subscriptions | [R7-forum](https://github.com/Code-the-Dream-School/R7-forum) |
+| 9<br/>10<br/>11<br/>12 | Ruby/Rails combined, Testing, Styling | Rails Basic Skills<br/>Rails Testing with RSPEC<br/>Rails Comprehensive<br/>Styling Rails with Bootstrap | [R7-additional](https://github.com/Code-the-Dream-School/R7-additional) |
+| 13<br/>14<br/>15 | Building and Using APIs | Building an API Part 1<br/>Building and API Part 2<br/>Calling the API with Fetch | [R7-rest](https://github.com/Code-the-Dream-School/R7-rest) |
+
 * [Week 0: Learning to Learn](https://github.com/Code-the-Dream-School/rails-guidebook/wiki/Week-0-Learning-to-Learn)
 * [Week 1: SQL Part 1](https://github.com/Code-the-Dream-School/rails-guidebook/wiki/Week-1-SQL-Part-1)
 * [Week 2: SQL Part 2](https://github.com/Code-the-Dream-School/rails-guidebook/wiki/Week-2-SQL-Part-2)
