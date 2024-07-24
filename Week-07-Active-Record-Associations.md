@@ -72,10 +72,42 @@
    - [ ] Verify all functionalities work correctly
 
 7. **Checking for Understanding**
-   - [ ] Answer questions in `lesson7-questions.txt`
+   - [ ] Answer questions in `lesson7-questions.txt` (see below)
 
 8. **Submitting Your Work**
    - [ ] Add and commit changes to `lesson7_1` branch
    - [ ] Push `lesson7_1` branch to GitHub
    - [ ] Create pull request
    - [ ] Submit link to the pull request in the homework submission form
+
+## Lesson7-questions.txt Responses
+
+
+1. before_action is the method used to run code before controller actions. To affect all controllers, you can place it in ApplicationController.
+
+2. The two important files created are the migration file and the model file (subscription.rb). After generating the model, you need to run bin/rails db:migrate.
+
+3. The migration creates a subscriptions table. Column names are id (primary key), forum_id (foreign key), user_id (foreign key), and priority. Foreign keys (forum_id, user_id) link to primary keys in other tables, ensuring referential integrity.
+
+4. The Subscription instance methods are user and forum. These allow you to access the associated User and Forum objects, respectively.
+
+5. Methods available to instances of User are subscriptions, posts, and forums. These methods return collections of the associated models.
+
+6. user.subscriptions returns an ActiveRecord::Associations::CollectionProxy. The attribute set in new_subscription is user_id, which gets the value from the user instance.
+
+7. To retrieve all the user's posts for a specific forum:
+```ruby
+user.posts.where(forum: forum)
+```
+
+The SQL executed is similar to:
+
+```sql
+SELECT "posts".* FROM "posts" WHERE "posts"."user_id" = ? AND "posts"."forum_id" = ?
+```
+
+8 The security risk is that someone could potentially delete posts they don’t own. To prevent this, the code should include before_action :authenticate_user! to ensure the user is logged in, and an additional check to verify the user owns the post (@post.user == current_user).
+
+9. Nesting routes under forum changes the URL structure, including the forum ID in the path (e.g., /forums/:forum_id/subscriptions). The additional hash key in params is :forum_id. Routes like index and show for subscriptions are unaffected by the nesting.
+
+10. Every action method must either render a view (e.g., render :new) or redirect to another URL (e.g., redirect_to @forum).
