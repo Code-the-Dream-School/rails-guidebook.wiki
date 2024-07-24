@@ -73,3 +73,29 @@
    - [ ] Generate migration to add `description:string` to `forums`.
    - [ ] Run `bin/rails db:migrate`.
    - [ ] Verify `
+
+## Lesson 6 Questions 
+
+1. When you generate a scaffold, it creates:
+  * A model file
+  * A controller file with CRUD actions
+  * Views for each CRUD action
+  * A migration file
+
+2. In config/routes.rb, you must include the HTTP method and the path. You can specify a variable using a symbol, such as :id. This creates a params[:id] variable accessible in the controller.
+
+3. The rails db:migrate command runs the migration files, applying changes to the database schema, such as creating or altering tables.
+
+4. The current database schema can be seen in the db/schema.rb file.
+
+5. To show the routes, use the command rails routes.
+
+6. Start the Rails console with rails console. You can perform CRUD operations using Active Record methods, e.g., Model.create, Model.find, Model.update, Model.destroy.
+
+7. ERB files contain embedded Ruby code, marked by <% ... %> for code execution and <%= ... %> for code output. These statements are executed on the server side before rendering the HTML.
+
+8. Forum is capitalized because it refers to the class name. @forum is an instance variable and follows Ruby's naming conventions. The @ symbol denotes an instance variable, making it accessible across instance methods.
+
+9. Forum.new initializes a new instance of Forum without saving it to the database. Forum.create initializes and saves the instance in one step. Forum.save cannot be used directly because save is an instance method, not a class method.
+
+10. The default behavior of the show action renders the show.html.erb view for the Forum instance. It knows which forum to show because of the params[:id] value, which is passed from the URL (e.g., /forums/1 sets params[:id] to 1). This value is retrieved from the route definition.
