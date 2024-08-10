@@ -96,17 +96,17 @@
 6. user.subscriptions returns an ActiveRecord::Associations::CollectionProxy. The attribute set in new_subscription is user_id, which gets the value from the user instance.
 
 7. To retrieve all the user's posts for a specific forum:
-```ruby
-user.posts.where(forum: forum)
-```
 
-The SQL executed is similar to:
+   ```ruby
+   user.posts.where(forum: forum)
+   ```
 
-```sql
-SELECT "posts".* FROM "posts" WHERE "posts"."user_id" = ? AND "posts"."forum_id" = ?
-```
+   The SQL executed is similar to:
 
-8 The security risk is that someone could potentially delete posts they don’t own. To prevent this, the code should include before_action :authenticate_user! to ensure the user is logged in, and an additional check to verify the user owns the post (@post.user == current_user).
+   ```sql
+   SELECT "posts".* FROM "posts" WHERE "posts"."user_id" = ? AND "posts"."forum_id" = ?
+   ```
+8. The security risk is that someone could potentially delete posts they don’t own. To prevent this, the code should include before_action :authenticate_user! to ensure the user is logged in, and an additional check to verify the user owns the post (@post.user == current_user).
 
 9. Nesting routes under forum changes the URL structure, including the forum ID in the path (e.g., /forums/:forum_id/subscriptions). The additional hash key in params is :forum_id. Routes like index and show for subscriptions are unaffected by the nesting.
 
