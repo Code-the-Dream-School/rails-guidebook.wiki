@@ -24,7 +24,7 @@ In this lesson, students will style their Ruby on Rails application using Bootst
    - [ ] Restart the server and verify Bootstrap is active
 
 2. **Change Background Color**:
-   - [ ] Add light color background in `application.css`
+   - [ ] Add light color background in `application.scss`
    - [ ] Wrap the yield statement in a `container-fluid` div in `application.html.erb`
    - [ ] Verify color change in the browser
 
